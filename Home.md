@@ -10,25 +10,16 @@
 
 برای استفاده از دیگر سرویسهای نقشه، مسیریابی و لجستیک میتوانید از لینک های زیر استفاده کنید:
 
-<ol>
-<li>
 [API های نقشه، مسیریابی و لجستیک پلتفرم نشان](https://platform.neshan.org/api/getting-started)
-</li>
-<li>
+
 [SDK های نقشه نشان](https://platform.neshan.org/sdks-extentions)
-</li>
-<li>
+
 [تایل ترافیک زنده نقشه و مسیریابی نشان](https://platform.neshan.org/sdk/web-sdk-traffic-tile)
-</li>
-<li>
+
 [نقشه ثابت / نقشه استاتیک (Static Map)](https://platform.neshan.org/sdk/static-map)
-</li>
-<li>
+
 [تعرفه سرویس های پلتفرم نشان](https://platform.neshan.org/pricing)
-</li>
-<li>
+
 [شرایط استفاده از سرویس ها و سوالات متداول](https://platform.neshan.org/faq/)
-</li>
-</ol>
 
 </div>
