@@ -133,13 +133,13 @@
 <div dir=ltr>
 
 ```java
-    public void togglePOILayer(View view) {
+    public void toggleClustering(View view) {
         ToggleButton toggleButton = (ToggleButton) view;
-        isPOIEnable = !isPOIEnable;
+        isClusteringEnable = !isClusteringnable;
         if (toggleButton.isChecked())
-            map.setPoiEnabled(true);
+            map.getSettings().setMarkerClusteringEnabled(true)
         else
-            map.setPoiEnabled(false);
+            map.getSettings().setMarkerClusteringEnabled(false)
     }
 ```
 
