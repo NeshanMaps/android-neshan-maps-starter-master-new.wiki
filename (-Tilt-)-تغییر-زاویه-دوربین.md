@@ -205,7 +205,7 @@
     public void toggleCameraTilt(View view) {
         ToggleButton toggleButton = (ToggleButton) view;
         isCameraTiltEnable = !isCameraTiltEnable;
-        if (toggleButton.isChecked())
+        if (toggleButton.isChecked()){
             //set tilt range from 30 to 90 degrees
             map.getSettings().setMinTiltAngle(30);
             map.getSettings().setMaxTiltAngle(90);
@@ -214,6 +214,7 @@
             map.getSettings().setMinTiltAngle(map.getTilt());
             map.getSettings().setMaxTiltAngle(map.getTilt());
         }
+}
 ```
 
 </div>
