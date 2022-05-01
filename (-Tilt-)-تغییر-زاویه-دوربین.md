@@ -214,7 +214,7 @@
             map.getSettings().setMinTiltAngle(map.getTilt());
             map.getSettings().setMaxTiltAngle(map.getTilt());
         }
-}
+    }
 ```
 
 </div>
