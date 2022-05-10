@@ -94,8 +94,8 @@ private void initLayoutReferences() {
     // Initializing views
     initViews();
 
-    // when clicked on map, a marker is added in clicked location
-    map.setOnMapClickListener(latLng -> {
+    // when long clicked on map, a marker is added in clicked location
+    map.setOnMapLongClickListener(latLng -> {
        map.addMarker(createMarker(latLng));
     });
     // when on marker clicked, change marker style to blue
