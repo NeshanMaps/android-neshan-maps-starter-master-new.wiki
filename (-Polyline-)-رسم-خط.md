@@ -95,15 +95,15 @@
     public Polyline drawLine(View view){
         // Adding some LatLng points to a latLngs
         ArrayList<LatLng> latLngs = new ArrayList<>();
-        latLngs.add(new LatLng(51.327650, 35.769368));
-        latLngs.add(new LatLng(51.323889, 35.756670));
-        latLngs.add(new LatLng(51.383889, 35.746670));
+        latLngs.add(new LatLng(35.769368,51.327650));
+        latLngs.add(new LatLng(35.756670,51.323889));
+        latLngs.add(new LatLng(35.746670,51.383889));
         // Creating a line from LineGeom. here we use getLineStyle() method to define line styles
         Polyline polyline = new Polyline(latLngs, getLineStyle());
         // adding the created line to lineLayer, showing it on map
         map.addPolyline(polyline);
         // focusing camera on first point of drawn line
-        map.moveCamera(new LatLng(51.327650, 35.769368),0.25f );
+        map.moveCamera(new LatLng(35.769368,51.327650),0.25f );
         map.setZoom(14,0);
         return polyline;
     }
