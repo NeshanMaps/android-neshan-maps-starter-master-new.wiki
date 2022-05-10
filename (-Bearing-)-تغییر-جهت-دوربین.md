@@ -236,9 +236,9 @@
         ToggleButton toggleButton = (ToggleButton) view;
         isCameraRotationEnable = !isCameraRotationEnable;
         if (toggleButton.isChecked())
-            map.getOptions().setRotatable(true);
+            map.getSettings().setMapRotationEnabled(true);
         else
-            map.getOptions().setRotatable(false);
+            map.getSettings().setMapRotationEnabled(false);
     }
 ```
 
